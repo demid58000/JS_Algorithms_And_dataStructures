@@ -1,0 +1,24 @@
+{
+  "name": "algorithms-js",
+  "version": "1.0.0",
+  "description": "Коллекция алгоритмов и структур данных на JavaScript",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "node --experimental-vm-modules node_modules/jest/bin/jest.js",
+    "test:watch": "node --experimental-vm-modules node_modules/jest/bin/jest.js --watch"
+  },
+  "keywords": [
+    "algorithms",
+    "data-structures",
+    "javascript",
+    "sorting",
+    "searching"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}
+
